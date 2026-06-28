@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajul's Belleza | Luxury Boutique Salon in Nashik</title>
+  <meta name="description" content="Experience premium beauty, hair styling, skin therapies, and luxury bridal services at Rajul's Belleza. Nashik's finest salon with an amber-candlelight ambient experience.">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="header-wrapper" id="header">
+    <div class="container navbar">
+      <a href="#home" class="logo" id="logo-link">
+        <img src="assets/logo.png" alt="Rajul's Belleza Logo" class="logo-img">
+        <span class="logo-text">Rajul's Belleza</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#booking" class="nav-link nav-btn btn btn-outline">Book Now</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <button class="hamburger" id="menu-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       1. HOME (HERO SECTION)
+       ========================================== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-tagline">Indulge in the Luxury of Elegance</span>
+        <h1 class="hero-title">Where Beauty Meets <span>Elegance</span></h1>
+        <p class="hero-description">Welcome to Nashik's premier luxury salon boutique. Immerse yourself in an ambient candlelight sanctuary designed to rejuvenate your hair, skin, and spirit.</p>
+        <div class="hero-btns">
+          <a href="#booking" class="btn btn-primary" id="hero-book-btn">Book Appointment</a>
+          <a href="#services" class="btn btn-light" id="hero-menu-btn">View Services Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       2. SERVICES MENU (LIST SECTION)
+       ========================================== -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Our Menu</span>
+        <h2 class="section-title">Exclusive Salon Services</h2>
+        <p class="section-desc">We offer a carefully curated selection of upscale hair, skin, and nails treatments customized to bring out your natural glow.</p>
+      </div>
+
+      <!-- Category Selector Tabs -->
+      <div class="services-tabs reveal reveal-delay-1">
+        <button class="tab-btn active" data-target="hair">Hair Styling</button>
+        <button class="tab-btn" data-target="facial">Facials & Skin</button>
+        <button class="tab-btn" data-target="makeup">Bridal & Makeup</button>
+        <button class="tab-btn" data-target="nails">Nail Spa</button>
+      </div>
+
+      <div class="services-content reveal reveal-delay-2">
+        <!-- TAB 1: HAIR -->
+        <div class="services-pane active" id="hair">
+          <div class="services-img-container">
+            <img src="assets/service_hair.png" alt="Premium Hair Styling Services" class="services-img">
+          </div>
+          <div class="services-list">
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Signature Haircut & Style</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹950</span>
+              </div>
+              <p class="service-desc">Master stylist consultation, precision haircut, relaxing wash, and custom blowout styling.</p>
+            </div>
+            
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Luxury Gold-Keratin Spa</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹1,800</span>
+              </div>
+              <p class="service-desc">Deep conditioning steam therapy infused with golden micro-nutrients to restore shine and strength.</p>
+            </div>
+
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Balayage & Golden Highlights</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹4,500</span>
+              </div>
+              <p class="service-desc">Hand-painted French balayage using high-end organic lighteners for sun-kissed golden hair dimension.</p>
+            </div>
+
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Royal Silk Smoothing Treatment</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹5,000</span>
+              </div>
+              <p class="service-desc">Advanced anti-frizz smoothing treatment that seals cuticle layer for up to 16 weeks of sleek hair.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: FACIAL -->
+        <div class="services-pane" id="facial">
+          <div class="services-img-container">
+            <img src="assets/service_facial.png" alt="Luxurious Facial Treatments" class="services-img">
+          </div>
+          <div class="services-list">
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">24K Gold Luxury Facial</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹3,500</span>
+              </div>
+              <p class="service-desc">Rejuvenating premium facial mask infused with active 24K gold dust for deep anti-aging cell renewal.</p>
+            </div>
+
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Amber Glow Skin Therapy</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹2,800</span>
+              </div>
+              <p class="service-desc">Soothing facial massage with natural amber extracts and essential oils under gentle steam treatment.</p>
+            </div>
+
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Hydra-Dew Botanical Facial</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹4,000</span>
+              </div>
+              <p class="service-desc">Multi-step oxygenated skin therapy providing intense hydration and instant line-smoothing glow.</p>
+            </div>
+
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Vitamin C Luminous Brightening</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹2,500</span>
+              </div>
+              <p class="service-desc">High-potency antioxidant treatment targeting sun spots and hyperpigmentation for clear, glowing skin.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: MAKEUP -->
+        <div class="services-pane" id="makeup">
+          <div class="services-img-container">
+            <img src="assets/about_stylist.png" alt="Bridal & Event Makeup" class="services-img">
+          </div>
+          <div class="services-list">
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Royal Bridal Makeover</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹18,000</span>
+              </div>
+              <p class="service-desc">Full HD airbrush bridal makeup, hair design, saree draping, lash extensions, and pre-bridal skin prep.</p>
+            </div>
+
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Luxury Party Makeup</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹5,500</span>
+              </div>
+              <p class="service-desc">Premium evening cosmetic application, dynamic hairstyles, contouring, and falsies lash styling.</p>
+            </div>
+
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Dewy Sun-Kissed Day Look</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹3,000</span>
+              </div>
+              <p class="service-desc">Minimalist, premium light-finish makeup prioritizing glass skin glow, styling, and simple hair blowouts.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: NAILS -->
+        <div class="services-pane" id="nails">
+          <div class="services-img-container">
+            <img src="assets/gallery_ambience.png" alt="Luxury Nails Spa" class="services-img">
+          </div>
+          <div class="services-list">
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Gold Dust Luxury Manicure</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹1,200</span>
+              </div>
+              <p class="service-desc">Exfoliating botanical gold scrub, skin nourishment mask, hot towel wrap, hand massage, and nail care.</p>
+            </div>
+
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Amber Hot-Stone Pedicure</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹1,500</span>
+              </div>
+              <p class="service-desc">Warm milk bath foot soak, amber salt scrub, volcanic hot-stone massage, and cuticle grooming.</p>
+            </div>
+
+            <div class="service-item">
+              <div class="service-title-price">
+                <h4 class="service-name">Acrylic Extensions & Luxury Art</h4>
+                <div class="service-dots"></div>
+                <span class="service-price">₹2,500</span>
+              </div>
+              <p class="service-desc">Premium full-set acrylic nail extensions with custom hand-painted luxury golden accents or chrome art.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       3. ABOUT US SECTION
+       ========================================== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <span class="section-subtitle">Our Heritage</span>
+          <h2 class="section-title">Where Passion Meets Luxury</h2>
+          <p class="about-story">"We believe beauty is an art, and every detail should whisper elegance and wellness."</p>
+          <p class="about-text">Founded in 2018, Rajul's Belleza has grown into Nashik's premier luxury salon boutique. Our vision is to combine modern master-stylist techniques with a warm, welcoming candle-lit sanctuary space. Each treatment is tailored to the individual client, emphasizing premium organic formulas, luxury care, and high-end results.</p>
+          <p class="about-text">Whether you are preparing for your royal wedding day, receiving a therapeutic facial, or getting a signature hair refresh, our team of passionate artists is committed to giving you an unforgettable luxury service.</p>
+          
+          <!-- Highlight Stats -->
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num" id="stat-est">2018</span>
+              <span class="stat-label">Established</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" id="stat-customers">5k+</span>
+              <span class="stat-label">Clients</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" id="stat-rating">4.9★</span>
+              <span class="stat-label">Rating</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-img-wrapper reveal reveal-delay-2">
+          <div class="about-img-container">
+            <img src="assets/about_stylist.png" alt="Stylist Working at Rajul's Belleza" class="about-img">
+          </div>
+          <div class="about-img-frame"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       4. GALLERY SECTION
+       ========================================== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Visual Tour</span>
+        <h2 class="section-title">Salon Gallery & Ambience</h2>
+        <p class="section-desc">Take a visual tour through our luxurious salon spaces and glimpse the artistry in action.</p>
+      </div>
+
+      <div class="gallery-grid reveal reveal-delay-1">
+        <!-- Item 1 -->
+        <div class="gallery-item" data-img="assets/hero_bg.png" data-caption="Luxurious Salon Interior & Styling Stations">
+          <img src="assets/hero_bg.png" alt="Salon Styling Stations" class="gallery-photo">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-maximize"></i></div>
+            <h4 class="gallery-item-title">Luxurious Ambience</h4>
+            <span class="gallery-item-category">Interior</span>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="gallery-item" data-img="assets/service_hair.png" data-caption="Signature Blowout & Gold Hair Coloring">
+          <img src="assets/service_hair.png" alt="Signature Hair Coloring" class="gallery-photo">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-maximize"></i></div>
+            <h4 class="gallery-item-title">Golden Balayage</h4>
+            <span class="gallery-item-category">Hair Design</span>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="gallery-item" data-img="assets/service_facial.png" data-caption="Relaxing Facial Skincare & Aromatherapy Sessions">
+          <img src="assets/service_facial.png" alt="Luxury Facial Spa Session" class="gallery-photo">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-maximize"></i></div>
+            <h4 class="gallery-item-title">Relaxing Spa Room</h4>
+            <span class="gallery-item-category">Facials & Skin</span>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="gallery-item" data-img="assets/about_stylist.png" data-caption="Professional Hair Color Consultation & Artistry">
+          <img src="assets/about_stylist.png" alt="Stylist Working" class="gallery-photo">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-maximize"></i></div>
+            <h4 class="gallery-item-title">Master Artistry</h4>
+            <span class="gallery-item-category">Styling</span>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="gallery-item" data-img="assets/gallery_ambience.png" data-caption="Aesthetic Relaxation Corner with Candles & Aromas">
+          <img src="assets/gallery_ambience.png" alt="Relaxation Corner" class="gallery-photo">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-maximize"></i></div>
+            <h4 class="gallery-item-title">Candlelight Glow</h4>
+            <span class="gallery-item-category">Ambience</span>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="gallery-item" data-img="assets/logo.png" data-caption="Rajul's Belleza Signature Seal of Luxury Care">
+          <img src="assets/logo.png" alt="Salon Logo Emblem" class="gallery-photo" style="background-color:#1A1715;">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-maximize"></i></div>
+            <h4 class="gallery-item-title">Emblem of Quality</h4>
+            <span class="gallery-item-category">Branding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       REVIEWS & TESTIMONIALS SECTION
+       ========================================== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Reviews</span>
+        <h2 class="section-title">Client Testimonials</h2>
+        <p class="section-desc">Listen to what our esteemed guests have to say about their boutique experiences at our salon.</p>
+      </div>
+
+      <div class="testimonials-grid reveal reveal-delay-1">
+        <!-- Review 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">"Rajul's Belleza is the absolute epitome of luxury. The candlelight ambiance makes you feel relaxed the moment you step in. The master haircut and blowout I received were flawless. Truly Nashik's best hidden gem."</p>
+          <div class="testimonial-client">
+            <div class="client-avatar">AK</div>
+            <div class="client-info">
+              <span class="client-name">Ananya Kulkarni</span>
+              <span class="client-role">Verified Guest</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card">
+          <div class="testimonial-rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">"I booked the Royal Bridal package for my wedding, and the makeup was absolutely breathtaking. It was elegant, radiant, and lasted the entire night. The stylists are professional and very welcoming."</p>
+          <div class="testimonial-client">
+            <div class="client-avatar">PD</div>
+            <div class="client-info">
+              <span class="client-name">Priya Deshmukh</span>
+              <span class="client-role">Bridal Client</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card">
+          <div class="testimonial-rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <p class="testimonial-quote">"The 24K Gold Facial treatment was wonderful. It's rare to find a place that matches high-end metropolitan standards in Nashik. Excellent, soothing hand massage and fantastic skin products."</p>
+          <div class="testimonial-client">
+            <div class="client-avatar">RV</div>
+            <div class="client-info">
+              <span class="client-name">Rohan Verma</span>
+              <span class="client-role">Spa Guest</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       5. APPOINTMENTS (BOOKING FORM)
+       ========================================== -->
+  <section class="appointments-section" id="booking">
+    <div class="container">
+      <div class="booking-wrapper reveal">
+        <div class="booking-form-container">
+          <div class="booking-header">
+            <h2 class="booking-title">Book an Appointment</h2>
+            <p class="booking-desc">Select your desired date and details below. We will confirm your luxury appointment within 15 minutes.</p>
+          </div>
+
+          <form class="booking-form" id="bookingForm">
+            <!-- Full Name -->
+            <div class="form-group">
+              <label for="booking-name" class="form-label">Full Name</label>
+              <input type="text" id="booking-name" class="form-input" placeholder="Your Name" required>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="form-group">
+              <label for="booking-phone" class="form-label">Phone Number</label>
+              <input type="tel" id="booking-phone" class="form-input" placeholder="Your Phone Number" pattern="[0-9]{10}" title="Please enter a valid 10-digit phone number" required>
+            </div>
+
+            <!-- Date -->
+            <div class="form-group">
+              <label for="booking-date" class="form-label">Appointment Date</label>
+              <input type="date" id="booking-date" class="form-input" required>
+            </div>
+
+            <!-- Time -->
+            <div class="form-group">
+              <label for="booking-time" class="form-label">Preferred Time</label>
+              <select id="booking-time" class="form-input" required>
+                <option value="" disabled selected>Choose Time Slot</option>
+                <option value="10:00 AM">10:00 AM – 11:30 AM</option>
+                <option value="11:30 AM">11:30 AM – 01:00 PM</option>
+                <option value="01:00 PM">01:00 PM – 02:30 PM</option>
+                <option value="02:30 PM">02:30 PM – 04:00 PM</option>
+                <option value="04:00 PM">04:00 PM – 05:30 PM</option>
+                <option value="05:30 PM">05:30 PM – 07:00 PM</option>
+                <option value="07:00 PM">07:00 PM – 08:30 PM</option>
+                <option value="08:30 PM">08:30 PM – 10:00 PM</option>
+              </select>
+            </div>
+
+            <!-- Guests -->
+            <div class="form-group">
+              <label for="booking-guests" class="form-label">Number of Guests</label>
+              <select id="booking-guests" class="form-input" required>
+                <option value="1" selected>1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4+">4+ Guests</option>
+              </select>
+            </div>
+
+            <!-- Service Preference -->
+            <div class="form-group">
+              <label for="booking-service" class="form-label">Preferred Service</label>
+              <select id="booking-service" class="form-input" required>
+                <option value="" disabled selected>Choose Service Category</option>
+                <option value="Hair Styling & Cut">Hair Styling & Cut</option>
+                <option value="Facial & Skin Care">Facial & Skin Care</option>
+                <option value="Bridal & Makeover">Bridal & Makeover</option>
+                <option value="Luxury Nail Care">Luxury Nail Care</option>
+              </select>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-primary booking-btn" id="booking-submit-btn">Request Reservation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       6. CONTACT & MAP SECTION
+       ========================================== */ -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Find Us</span>
+        <h2 class="section-title">Contact & Location</h2>
+        <p class="section-desc">Connect with us, view operational timings, or find step-by-step directions to our Nashik boutique.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Details -->
+        <div class="contact-info-wrapper reveal">
+          <!-- Address -->
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-item-details">
+              <h4 class="contact-item-title">Our Location</h4>
+              <span class="contact-item-value">Rajul's Belleza, College Road,<br>Nashik, Maharashtra 422005, India</span>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-item-details">
+              <h4 class="contact-item-title">Phone Number</h4>
+              <span class="contact-item-value"><a href="tel:+919823012345" id="contact-phone-link">+91 98230 12345</a></span>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-item-details">
+              <h4 class="contact-item-title">Email Address</h4>
+              <span class="contact-item-value"><a href="mailto:info@rajulsbelleza.com" id="contact-email-link">info@rajulsbelleza.com</a></span>
+            </div>
+          </div>
+
+          <!-- Hours -->
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-clock"></i></div>
+            <div class="contact-item-details">
+              <h4 class="contact-item-title">Salon Hours</h4>
+              <div class="contact-hours-list">
+                <div class="contact-hour-row">
+                  <span>Monday – Sunday</span>
+                  <span>10:00 AM – 11:00 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Socials -->
+          <div class="contact-item">
+            <div class="contact-item-details">
+              <h4 class="contact-item-title">Follow Our Artistry</h4>
+              <div class="contact-socials">
+                <a href="https://instagram.com" class="social-circle" target="_blank" aria-label="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://facebook.com" class="social-circle" target="_blank" aria-label="Follow us on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://pinterest.com" class="social-circle" target="_blank" aria-label="Follow us on Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Map Iframe -->
+        <div class="map-container reveal reveal-delay-2">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14995.830911762143!2d73.7621908471465!3d19.99969145892557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdd9079978643df%3A0xe54d896ba4b54e7d!2sCollege%20Rd%2C%20Nashik%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Rajul's Belleza location on Google Maps">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- About Col -->
+        <div class="footer-col">
+          <div class="footer-logo">
+            <img src="assets/logo.png" alt="Rajul's Belleza Luxury Logo" class="footer-logo-img">
+            <span class="footer-logo-text">Rajul's Belleza</span>
+          </div>
+          <p class="footer-desc">Crafting beauty and confidence with custom master-stylist services, relaxing treatments, and a luxurious warm-amber boutique ambiance.</p>
+        </div>
+
+        <!-- Links Col -->
+        <div class="footer-col">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#services" class="footer-link">Services Menu</a></li>
+            <li><a href="#about" class="footer-link">About Us</a></li>
+            <li><a href="#gallery" class="footer-link">Gallery</a></li>
+            <li><a href="#booking" class="footer-link">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <!-- Location Col -->
+        <div class="footer-col">
+          <h4 class="footer-title">Salon Boutique</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>College Road, Nashik, MH 422005</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 98230 12345</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@rajulsbelleza.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Rajul's Belleza. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#home">Privacy Policy</a>
+          <a href="#home">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       MODALS & FLOATING WIDGETS
+       ========================================== -->
+       
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="galleryLightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Booking Confirmation Success Modal -->
+  <div class="modal" id="successModal">
+    <div class="modal-content">
+      <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h3 class="modal-title">Reservation Requested</h3>
+      <p class="modal-desc">Thank you, <strong id="confirm-name"></strong>. Your reservation request for <strong id="confirm-date"></strong> at <strong id="confirm-time"></strong> (<strong id="confirm-guests"></strong>) has been logged. We will contact you at <strong id="confirm-phone"></strong> within 15 minutes to finalize details.</p>
+      <button class="btn btn-primary modal-close-btn" id="modalClose">Close Window</button>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Widget -->
+  <div class="whatsapp-widget">
+    <span class="whatsapp-bubble">Chat with us on WhatsApp</span>
+    <a href="https://wa.me/919823012345?text=Hello%20Rajul's%20Belleza,%20I%20would%20like%20to%20inquire%20about%20booking%20a%20salon%20session!" 
+       class="whatsapp-btn" 
+       target="_blank" 
+       id="whatsapp-button"
+       aria-label="Chat with us on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
